@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <title>Movie Central</title>
+  </head>
+  <body>
+    <!-- navigation bar -->
+    <nav>
+      <h1>Movie Central</h1>
+      <div id="nav-container">
+        <div>About</div>
+        <div>Request</div>
+        <div>Account</div>
+        <input
+          type="text"
+          name="search"
+          id="search"
+          placeholder="Search movies"
+        />
+      </div>
+    </nav>
+
+    <!-- movies listings -->
+    <div class="movie-container">
+      <div class="box">
+        <h3 class="movie-title">SpiderMan No Way Home</h3>
+        <div class="movie-content">
+          <img
+            class="movie-image"
+            src="./assets/images/SpiderMan No Way Home.jpeg"
+            alt="spiderman"
+          />
+          <p class="description">
+            With Spider-Man's identity now revealed, Peter asks Doctor Strange
+            for help. When a spell goes wrong, dangerous foes from other worlds
+            start to appear.
+          </p>
+        </div>
+      </div>
+      <div class="box">
+        <h3 class="movie-title">Captain America Civil War.</h3>
+        <div class="movie-content">
+          <img
+            class="movie-image"
+            src="./assets/images/Captain America Civil War.jpeg"
+            alt="spiderman"
+          />
+          <p class="description">
+            Political involvement in the Avengers' affairs causes a rift between
+            Captain America and Iron Man.
+          </p>
+        </div>
+      </div>
+      <div class="box">
+        <h3 class="movie-title">DeadPool</h3>
+        <div class="movie-content">
+          <img
+            class="movie-image"
+            src="./assets/images/Deadpool.jpeg"
+            alt="spiderman"
+          />
+          <p class="description">
+            A wisecracking mercenary gets experimented on and becomes immortal
+            yet hideously scarred, and sets out to track down the man who ruined
+            his looks.
+          </p>
+        </div>
+      </div>
+      <div class="box">
+        <h3 class="movie-title">Ford Vs Farrai</h3>
+        <div class="movie-content">
+          <img
+            class="movie-image"
+            src="./assets/images/Ford Vs Farrai.jpeg"
+            alt="spiderman"
+          />
+          <p class="description">
+            American car designer Carroll Shelby and driver Ken Miles battle
+            corporate interference and the laws of physics to build a
+            revolutionary race car for Ford in order to defeat Ferrari at the 24
+            Hours of Le Mans in 1966.
+          </p>
+        </div>
+      </div>
+      <div class="box">
+        <h3 class="movie-title">Fury</h3>
+        <div class="movie-content">
+          <img
+            class="movie-image"
+            src="./assets/images/Fury.jpeg"
+            alt="spiderman"
+          />
+          <p class="description">
+            A grizzled tank commander makes tough decisions as he and his crew
+            fight their way across Germany in April, 1945.
+          </p>
+        </div>
+      </div>
+      <div class="box">
+        <h3 class="movie-title">No Time To Die</h3>
+        <div class="movie-content">
+          <img
+            class="movie-image"
+            src="./assets/images/No Time To Die.jpeg"
+            alt="spiderman"
+          />
+          <p class="description">
+            James Bond has left active service. His peace is short-lived when
+            Felix Leiter, an old friend from the CIA, turns up asking for help,
+            leading Bond onto the trail of a mysterious villain armed with
+            dangerous new technology.
+          </p>
+        </div>
+      </div>
+      <div class="box">
+        <h3 class="movie-title">Oppenheimer</h3>
+        <div class="movie-content">
+          <img
+            class="movie-image"
+            src="./assets/images/Oppenheimer.jpeg"
+            alt="spiderman"
+          />
+          <p class="description">
+            A dramatization of the life story of J. Robert Oppenheimer, the
+            physicist who had a large hand in the development of the atomic
+            bombs that brought an end to World War II.
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <footer id="footer">
+      <div class="review-section">
+        <h3>Movie Review</h3>
+        <form>
+          <label for="name">Name:</label>
+          <input type="text" id="name" name="name" placeholder="Your name" />
+
+          <label for="email">Email:</label>
+          <input
+            type="email"
+            id="email"
+            name="email"
+            placeholder="Your email"
+          />
+
+          <label for="rating">Rating:</label>
+          <select id="rating" name="rating">
+            <option value="" disabled selected>Select rating</option>
+            <option value="1">1 - Poor</option>
+            <option value="2">2 - Fair</option>
+            <option value="3">3 - Good</option>
+            <option value="4">4 - Very Good</option>
+            <option value="5">5 - Excellent</option>
+          </select>
+
+          <label for="review-text">Review:</label>
+          <textarea
+            id="review-text"
+            name="review-text"
+            rows="4"
+            placeholder="Write your review here"
+          ></textarea>
+
+          <button type="submit">Submit Review</button>
+        </form>
+      </div>
+    </footer>
+  </body>
+</html>

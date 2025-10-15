@@ -1,0 +1,79 @@
+* {
+  background-color: #d2c1b6;
+  margin: 0;
+  padding: 0;
+}
+
+h1 {
+  text-align: center;
+  margin: 20px;
+  color: #234c6a;
+}
+
+#nav-container {
+  border: 1px solid black;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  padding: 20px;
+  background-color: #1b3c53;
+}
+
+#nav-container div {
+  background-color: #1b3c53;
+  color: #d2c1b6;
+}
+
+#search {
+  padding: 5px;
+  border-radius: 40px;
+  border: none;
+}
+
+.movie-container {
+  display: flex;
+  flex-direction: column; /* Add this line */
+  justify-content: center; /* Keep this for horizontal centering */
+  align-items: center; /* Optional: to center boxes horizontally */
+  margin-top: 40px;
+}
+
+.box {
+  background: #234c6a;
+  border-radius: 8px;
+  padding: 20px;
+  width: 70%;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.movie-title {
+  text-align: center;
+  margin-bottom: 16px;
+}
+
+.movie-content {
+  display: flex;
+  align-items: top;
+  justify-content: center;
+}
+
+.movie-image {
+  width: 30%; /* adjust as needed */
+  margin-right: 24px;
+  border-radius: 6px;
+}
+
+.description {
+  flex: 1;
+  font-size: 16px;
+  margin: 0;
+}
+
+#footer {
+  border: 2px solid black;
+  margin: 20px;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: left;
+}
